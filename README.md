@@ -1,2 +1,0 @@
-# Dropkick-NDS
-Universal
